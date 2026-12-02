@@ -1,4 +1,4 @@
-package com.example.penny_note
+package com.phoopwintsone.pennynote
 
 import io.flutter.embedding.android.FlutterActivity
 
